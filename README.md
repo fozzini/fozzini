@@ -6,6 +6,8 @@
 
 ## Radio, navigation, networks, support
 
+Python and Bash tools for Ubuntu, tested on 22.04 and 24.04.
+
 - [rf-link-budget](https://github.com/fozzini/rf-link-budget): will this radio link hold?
 - [nmea-ais-decoder](https://github.com/fozzini/nmea-ais-decoder): GPS, gyrocompass and AIS messages to JSON
 - [site-netcheck](https://github.com/fozzini/site-netcheck): network check of a site, with a report
@@ -13,9 +15,9 @@
 - [lan-watch](https://github.com/fozzini/lan-watch): shows what changed on a network between two nmap scans
 - [subnet-plan](https://github.com/fozzini/subnet-plan): IP addressing plan from the number of devices
 - [log-triage](https://github.com/fozzini/log-triage): groups the errors of a log file
-- [backup-verify](https://github.com/fozzini/backup-verify): finds missing or damaged files in a backup
-- [linux-health](https://github.com/fozzini/linux-health): Linux health check in Bash
-- [windows-support-kit](https://github.com/fozzini/windows-support-kit): Windows support report in one batch file
+- [backup-verify](https://github.com/fozzini/backup-verify): finds missing or damaged files in a backup, with or without the original
+- [linux-health](https://github.com/fozzini/linux-health): health check of one Ubuntu machine, or several over SSH
+- [ubuntu-support-kit](https://github.com/fozzini/windows-support-kit): Ubuntu support report in one Bash script
 - [LFS-2025-From-Scratch](https://github.com/fozzini/LFS-2025-From-Scratch): a Linux system built from source, in progress
 
 ## Applications
