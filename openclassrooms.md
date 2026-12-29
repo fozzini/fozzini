@@ -31,9 +31,9 @@
 
 <img src="images/openclassrooms/01-prise-en-main.webp" alt="Illustration" width="640">
 
-🇫🇷 Plan de formation et veille, présentés au mentor. Pas de code.
+🇫🇷 Première soutenance avec le mentor, et premiers cours : veille informationnelle et métiers du développement. Pas de code.
 
-🇬🇧 Training plan and technology watch, presented to the mentor. No code.
+🇬🇧 First presentation to the mentor, and first courses: keeping up with the field, developer jobs. No code.
 
 Soutenance / defence: 09/03/2021
 
