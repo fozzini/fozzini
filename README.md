@@ -17,7 +17,7 @@ Python and Bash tools for Ubuntu, tested on 22.04 and 24.04.
 - [log-triage](https://github.com/fozzini/log-triage): groups the errors of a log file
 - [backup-verify](https://github.com/fozzini/backup-verify): finds missing or damaged files in a backup, with or without the original
 - [linux-health](https://github.com/fozzini/linux-health): health check of one Ubuntu machine, or several over SSH
-- [ubuntu-support-kit](https://github.com/fozzini/windows-support-kit): Ubuntu support report in one Bash script
+- [ubuntu-support-kit](https://github.com/fozzini/ubuntu-support-kit): Ubuntu support report in one Bash script
 - [LFS-2025-From-Scratch](https://github.com/fozzini/LFS-2025-From-Scratch): a Linux system built from source, in progress
 
 ## Applications
@@ -29,7 +29,9 @@ The code is private. Each page explains the app in French and English.
 - [Hangar](fiches/hangar.md): sends large files to your own server
 - [FlightFinder](fiches/flightfinder.md): flight prices and alerts
 
-## Front-end training, OpenClassrooms 2021-2022
+## Training, OpenClassrooms
+
+[All 14 projects, in order](openclassrooms.md). The main ones:
 
 - [HRnet](https://github.com/fozzini/P14-HRnet): React, Redux, two npm packages
 - [Argent Bank](https://github.com/fozzini/p13-ArgentBank): React, Redux, API
