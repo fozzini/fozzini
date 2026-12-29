@@ -1,10 +1,12 @@
 # FlightFinder
 
-[Mon site / My website](https://foezon.com)
+[Site FlightFinder / FlightFinder website](https://voyage.ladderx.io) · [Mon site / My website](https://foezon.com)
+
+<a href="https://voyage.ladderx.io"><img src="../images/flightfinder.webp" alt="FlightFinder, page d'accueil / home page" width="640"></a>
 
 ## 🇫🇷 Français
 
-Application web qui compare les prix des vols et prévient quand ils baissent.
+Application web qui compare les prix des vols, surtout entre le Golfe, le Maroc et l'Europe.
 
 **Ce qu'elle fait**
 
@@ -14,11 +16,11 @@ Application web qui compare les prix des vols et prévient quand ils baissent.
 
 **Réalisation :** Node.js, Express et SQLite. JavaScript simple dans le navigateur. Hébergée sur mon serveur.
 
-**État (décembre 2026) :** usage personnel, accès protégé. Le code est privé.
+**État (décembre 2026) :** en ligne, recherche gratuite et sans compte. La réservation se fait chez le vendeur. Le code est privé.
 
 ## 🇬🇧 English
 
-Web app that compares flight prices and warns you when they drop.
+Web app that compares flight prices, mainly between the Gulf, Morocco and Europe.
 
 **What it does**
 
@@ -28,7 +30,7 @@ Web app that compares flight prices and warns you when they drop.
 
 **How it is built:** Node.js, Express and SQLite. Plain JavaScript in the browser. Hosted on my own server.
 
-**Status (December 2026):** personal use, access is protected. The code is private.
+**Status (December 2026):** online, free to search with no account. Booking takes place on the seller's site. The code is private.
 
 ## 🇸🇦 العربية
 

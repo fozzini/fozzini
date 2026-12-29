@@ -29,11 +29,11 @@ The code is private. Each page explains the app in French and English.
 - [DopaMind](fiches/dopamind.md): focus app, three tasks a day, submitted to the App Store · [website](https://dopamindapp.cloud)
 - [MapLink](fiches/maplink.md): opens a map link in the app of your choice · [App Store](https://apps.apple.com/app/id6847312026)
 - [Hangar](fiches/hangar.md): sends large files to your own server
-- [FlightFinder](fiches/flightfinder.md): flight prices and alerts
+- [FlightFinder](fiches/flightfinder.md): flight price comparison for the Gulf, Morocco and Europe · [website](https://voyage.ladderx.io)
 
 ## Training, OpenClassrooms
 
-[All 14 steps, with my project at each one](openclassrooms.md). The main projects:
+[All 14 steps, in pictures](openclassrooms.md). The main projects:
 
 - [HRnet](https://github.com/fozzini/P14-HRnet): React, Redux, two npm packages
 - [Argent Bank](https://github.com/fozzini/p13-ArgentBank): React, Redux, API
