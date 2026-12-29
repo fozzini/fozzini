@@ -22,8 +22,8 @@
 
 The code is private. Each page explains the app in French and English.
 
-- [DopaMind](fiches/dopamind.md): focus app, three tasks a day · [website](https://dopamindapp.cloud)
-- [MapLink](fiches/maplink.md): opens a map link in the app of your choice · [website](https://fozzini.github.io/dopamind-legal/mapjump/)
+- [DopaMind](fiches/dopamind.md): focus app, three tasks a day, submitted to the App Store · [website](https://dopamindapp.cloud)
+- [MapLink](fiches/maplink.md): opens a map link in the app of your choice · [App Store](https://apps.apple.com/app/id6847312026)
 - [Hangar](fiches/hangar.md): sends large files to your own server
 - [FlightFinder](fiches/flightfinder.md): flight prices and alerts
 

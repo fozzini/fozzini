@@ -1,6 +1,6 @@
 # MapLink
 
-[Page de MapLink / MapLink page](https://fozzini.github.io/dopamind-legal/mapjump/) · [Mon site / My website](https://foezon.com)
+[App Store](https://apps.apple.com/app/id6847312026) · [Page de MapLink / MapLink page](https://fozzini.github.io/dopamind-legal/mapjump/) · [Mon site / My website](https://foezon.com)
 
 ## 🇫🇷 Français
 
@@ -14,7 +14,7 @@ Application iPhone qui ouvre n'importe quel lien de carte dans l'application de 
 
 **Réalisation :** Swift et SwiftUI, avec une extension de partage et une extension Safari. Compilation automatique avec Codemagic.
 
-**État (décembre 2026) :** en préparation pour l'App Store. Le code est privé.
+**État (décembre 2026) :** [disponible sur l'App Store](https://apps.apple.com/app/id6847312026). Le code est privé.
 
 ## 🇬🇧 English
 
@@ -28,7 +28,7 @@ iPhone app that opens any map link in the map app you prefer. A Google Maps link
 
 **How it is built:** Swift and SwiftUI, with a share extension and a Safari extension. Automatic builds with Codemagic.
 
-**Status (December 2026):** being prepared for the App Store. The code is private.
+**Status (December 2026):** [available on the App Store](https://apps.apple.com/app/id6847312026). The code is private.
 
 ---
 
