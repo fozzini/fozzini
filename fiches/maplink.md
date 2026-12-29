@@ -30,6 +30,10 @@ iPhone app that opens any map link in the map app you prefer. A Google Maps link
 
 **Status (December 2026):** [available on the App Store](https://apps.apple.com/app/id6847312026). The code is private.
 
+## 🇸🇦 العربية
+
+<p dir="rtl">يفتح رابط الخريطة في التطبيق الذي تختاره. متوفر على متجر App Store.</p>
+
 ---
 
 Florian Foezon · [foezon.com](https://foezon.com) · [Contact](https://foezon.com/contact) · [GitHub](https://github.com/fozzini)

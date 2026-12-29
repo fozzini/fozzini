@@ -4,6 +4,8 @@
 
 🇬🇧 My whole training, step by step, with my project at each step. Front-end developer diploma, level 6 (equivalent to a bachelor's degree), awarded in 2022.
 
+<p dir="rtl">🇸🇦 مساري التدريبي كاملًا، خطوة بخطوة، مع مشروعي في كل خطوة. شهادة مطوّر واجهات أمامية، المستوى 6 (ما يعادل البكالوريوس)، حصلت عليها عام 2022.</p>
+
 ## Développeur front-end / Front-end developer, 2021-2022
 
 | Étape / Step | Intitulé / Title | Mon projet / My project | Techniques | Validé / Passed |

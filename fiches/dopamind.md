@@ -30,6 +30,10 @@ iPhone app for people who are easily distracted: three tasks a day, no more.
 
 **Status (December 2026):** submitted to the App Store, awaiting approval. The code is private.
 
+## 🇸🇦 العربية
+
+<p dir="rtl">تطبيق للتركيز: ثلاث مهام في اليوم. مُرسَل إلى متجر App Store.</p>
+
 ---
 
 Florian Foezon · [foezon.com](https://foezon.com) · [Contact](https://foezon.com/contact) · [GitHub](https://github.com/fozzini)

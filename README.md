@@ -4,6 +4,8 @@
 
 🇫🇷 Ingénieur maintenance et support terrain : radar, communications navales, RF et réseaux. 15 ans d'expérience, dont 11 en Arabie saoudite. Je développe aussi des applications iOS et web.
 
+<p dir="rtl">🇸🇦 مهندس خدمة ميدانية: الرادار والاتصالات البحرية والترددات الراديوية والشبكات. خبرة 15 عامًا، منها 11 في المملكة العربية السعودية. أطوّر أيضًا تطبيقات iOS وتطبيقات ويب. لغات العمل: الإنجليزية والفرنسية، والعربية بمستوى أساسي.</p>
+
 ## Radio, navigation, networks, support
 
 Python and Bash tools for Ubuntu, tested on 22.04 and 24.04.

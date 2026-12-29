@@ -30,6 +30,10 @@ Web app that compares flight prices and warns you when they drop.
 
 **Status (December 2026):** personal use, access is protected. The code is private.
 
+## 🇸🇦 العربية
+
+<p dir="rtl">تطبيق ويب يقارن أسعار الرحلات الجوية وينبّهك عند انخفاضها.</p>
+
 ---
 
 Florian Foezon · [foezon.com](https://foezon.com) · [Contact](https://foezon.com/contact) · [GitHub](https://github.com/fozzini)

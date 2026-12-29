@@ -30,6 +30,10 @@ iPhone app that sends large files to your own server.
 
 **Status (December 2026):** in development. The code is private.
 
+## 🇸🇦 العربية
+
+<p dir="rtl">إرسال الملفات الكبيرة إلى خادمك الخاص.</p>
+
 ---
 
 Florian Foezon · [foezon.com](https://foezon.com) · [Contact](https://foezon.com/contact) · [GitHub](https://github.com/fozzini)
