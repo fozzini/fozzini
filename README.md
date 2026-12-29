@@ -31,7 +31,7 @@ The code is private. Each page explains the app in French and English.
 
 ## Training, OpenClassrooms
 
-[All 14 projects, in order](openclassrooms.md). The main ones:
+[All 14 steps, with my project at each one](openclassrooms.md). The main projects:
 
 - [HRnet](https://github.com/fozzini/P14-HRnet): React, Redux, two npm packages
 - [Argent Bank](https://github.com/fozzini/p13-ArgentBank): React, Redux, API
